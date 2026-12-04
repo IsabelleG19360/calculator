@@ -1,4 +1,4 @@
-from calculator import add, subtract, multiply, divide
+from calculator import add, subtract, multiply, divide, circle_area
 
 def test_add():
     assert add(2, 3) == 5
@@ -21,3 +21,9 @@ def test_divide_uneven():
 
     # Assert
     assert result == 2.5
+
+def test_circle_area():
+    assert round(circle_area(2), 2) == 12.57
+
+def test_circle_area_negative():
+    assert circle_area(-2) == "Error"

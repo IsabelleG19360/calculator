@@ -1,4 +1,5 @@
 # SCCM4910 lab project - a four operation calculator
+import math
 
 def add(a, b):
 	return a+b
@@ -11,6 +12,11 @@ def multiply(a, b):
 
 def divide(a, b):
 	return a/b 
+
+def circle_area(radius):
+    if radius < 0:
+        return "NaN"
+    return math.pi * radius ** 2
 
 def main():
 	while True:
