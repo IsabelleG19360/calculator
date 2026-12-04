@@ -15,7 +15,7 @@ def divide(a, b):
 
 def circle_area(radius):
     if radius < 0:
-        return "NaN"
+        return "Error"
     return math.pi * radius ** 2
 
 def main():
